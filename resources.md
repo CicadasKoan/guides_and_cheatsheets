@@ -70,4 +70,65 @@ You can host a self-updating news dashboard on GitHub for free using **GitHub Pa
 
 That gives you a personal, always-updated security-news page living in your own repo.
 
+---
+
+## Books
+
+> **Check the edition.** You don't need the newest printing — the fundamentals age well — but tooling and syntax move, so for the hands-on titles grab the latest edition when you can (e.g. *Black Hat Python* 2nd ed. moved to Python 3). Older classics are still worth reading; just know some commands/screens will look dated.
+
+> **Digital vs. physical.** A lot of these are available as PDFs/eBooks — and plenty legally free or DRM-free: many No Starch and O'Reilly titles sell DRM-free, authors post drafts, your public library lends eBooks (Libby/OverDrive), O'Reilly's platform is often free through a library card, and the Internet Archive and Humble Bundle both carry security titles. Worth checking those before anything sketchier. That said, a physical copy is the move if you read offline when you go dark (off-grid / disconnected) — no battery, no signal, no DRM, just the book. Buy the ones you'll actually reference.
+
+### By topic (technical)
+
+**Pentesting & methodology**
+- *Penetration Testing: A Hands-On Introduction to Hacking* — Georgia Weidman (the beginner's book)
+- *The Hacker Playbook 2 / 3* — Peter Kim
+- *Metasploit: The Penetration Tester's Guide* — Kennedy, O'Gorman, Kearns, Aharoni
+- *RTFM: Red Team Field Manual* / *BTFM: Blue Team Field Manual* — pocket command references
+
+**Web**
+- *The Web Application Hacker's Handbook* — Stuttard & Pinto (older, still the bible)
+- *Bug Bounty Bootcamp* — Vickie Li
+- *Real-World Bug Hunting* — Peter Yaworski
+
+**Python & scripting**
+- *Black Hat Python* — Justin Seitz (get the 2nd ed. — Python 3)
+- *Violent Python* — TJ O'Connor
+
+**Networking & packets**
+- *Practical Packet Analysis* — Chris Sanders (Wireshark)
+- *Nmap Network Scanning* — Gordon "Fyodor" Lyon
+
+**Binary, RE & exploitation**
+- *Hacking: The Art of Exploitation* — Jon Erickson
+- *Practical Malware Analysis* — Sikorski & Honig
+- *Practical Binary Analysis* — Dennis Andriesse
+- *The Ghidra Book* — Eagle & Nance
+
+**Social engineering**
+- *Social Engineering: The Science of Human Hacking* — Christopher Hadnagy
+- *The Art of Deception* — Kevin Mitnick
+
+**Crypto**
+- *Serious Cryptography* — Jean-Philippe Aumasson
+
+### For the culture (narrative)
+
+**Non-fiction / true stories** (read like thrillers, actually happened)
+- *Ghost in the Wires* — Kevin Mitnick (his own story)
+- *The Cuckoo's Egg* — Cliff Stoll (the original hacker-hunt)
+- *Countdown to Zero Day* — Kim Zetter (Stuxnet)
+- *Sandworm* — Andy Greenberg
+- *This Is How They Tell Me the World Ends* — Nicole Perlroth (the zero-day market)
+- *Kingpin* — Kevin Poulsen · *American Kingpin* — Nick Bilton (Silk Road)
+- *Cult of the Dead Cow* — Joseph Menn
+
+**Fiction** (novels)
+- *Daemon* / *Freedom™* — Daniel Suarez
+- *Little Brother* — Cory Doctorow
+- *Neuromancer* — William Gibson
+- *Snow Crash* / *Cryptonomicon* — Neal Stephenson
+
+---
+
 *For situational awareness and learning. Reading about a breach or CVE is research; acting on it against systems you don't own is not.*
