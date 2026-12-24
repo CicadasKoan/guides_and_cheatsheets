@@ -18,6 +18,12 @@ A collection of beginner-friendly guides, quick references, and command cheatshe
 | **Powershell** | CTFs | [Read Sheet](./powershell-ctf-cheatsheet.md) |
 | **SQL** | CTFs | [Read Sheet](./sql-injection-cheatsheet.md) |
 
+## Miscellaneous
+
+| Misc | Topic | Link |
+| :--- | :--- | :--- |
+| **Resources** | General | [Read Sheet](./resources.md) |
+
 ---
 
 <sub>If you spot any errors or have suggestions, feel free to open an issue or let me know.</sub>
