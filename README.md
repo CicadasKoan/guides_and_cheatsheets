@@ -22,7 +22,7 @@ A collection of beginner-friendly guides, quick references, and command cheatshe
 
 | Misc | Topic | Link |
 | :--- | :--- | :--- |
-| **Resources** | General | [Read Sheet](./resources.md) |
+| **Resources** | Be Current | [Read Sheet](./resources.md) |
 
 ---
 
