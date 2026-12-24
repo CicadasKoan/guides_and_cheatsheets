@@ -12,7 +12,9 @@ A collection of beginner-friendly guides, quick references, and command cheatshe
 
 | Cheatsheet | Focus | Link |
 | :--- | :--- | :--- |
-| *(Coming soon)* | — | — |
+| **Linux** | CTFs | [Read Sheet](./beginners-guide-to-ctfs.md) |
+| **Powershell** | CTFs | [Read Sheet](./powershell-ctf-cheatsheet.md) |
+| **Flags** | CTFs | [Read Sheet](./tools-flags-cheatsheet.md) |
 
 ---
 
