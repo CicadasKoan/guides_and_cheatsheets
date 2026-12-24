@@ -123,6 +123,7 @@ What the flags mean:
 - `-sV` — **version detection** (this is the money flag — it tells you *exactly* what software and version)
 - `-sC` — run the **default NSE scripts** (grabs banners, anonymous FTP, SMB info, etc.)
 - `-oN nmap_initial.txt` — save output to a file (always save your scans)
+- **Shortcut:** `-sC` and `-sV` can be combined as **`-sCV`**
 
 ### Don't skip: full-port + UDP
 A service hiding on a high port is a classic CTF trick. If you used RustScan you've got all TCP ports. For a pure-Nmap full scan:
