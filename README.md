@@ -12,10 +12,11 @@ A collection of beginner-friendly guides, quick references, and command cheatshe
 
 | Cheatsheet | Focus | Link |
 | :--- | :--- | :--- |
-| **Linux** | CTFs | [Read Sheet](./linux-ctf-cheatsheet.md) |
-| **Powershell** | CTFs | [Read Sheet](./powershell-ctf-cheatsheet.md) |
 | **Flags** | CTFs | [Read Sheet](./tools-flags-cheatsheet.md) |
 | **Forensics** | CTFs | [Read Sheet](./forensics-stego-cheatsheet.md) |
+| **Linux** | CTFs | [Read Sheet](./linux-ctf-cheatsheet.md) |
+| **Powershell** | CTFs | [Read Sheet](./powershell-ctf-cheatsheet.md) |
+| **SQL** | CTFs | [Read Sheet](./sql-injection-cheatsheet.md) |
 
 ---
 
